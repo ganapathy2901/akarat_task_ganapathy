@@ -1,0 +1,63 @@
+.btn-group button {
+    background-color: #04AA6D;
+    /* Green background */
+    border: 1px solid green;
+    /* Green border */
+    color: white;
+    /* White text */
+    padding: 10px 24px;
+    /* Some padding */
+    cursor: pointer;
+    /* Pointer/hand icon */
+    float: left;
+    /* Float the buttons side by side */
+    /* margin-left: 121px; */
+}
+
+/* Clear floats (clearfix hack) */
+.btn-group:after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+.btn-group button:not(:last-child) {
+    border-right: none;
+    /* Prevent double borders */
+}
+
+/* Add a background color on hover */
+.btn-group button:hover {
+    background-color: #3e8e41;
+}
+
+.head {
+    margin-left: 121px;
+    font-size: 50px;
+}
+
+.container,
+.container-sm {
+    max-width: 100;
+    margin-top: 100px;
+    margin-right: 316px;
+}
+
+.py-5 {
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+}
+
+.border {
+    margin-left: 339px;
+    border-style: solid;
+}
+
+.btn-1 {
+    margin-left: 25%;
+}
+
+.btn-2 {
+    margin-left: 100px;
+
+}
